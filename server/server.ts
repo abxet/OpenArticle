@@ -1,4 +1,4 @@
-console.log("SERVER BUILD 999");
+
 import express from "express";
 import dotenv from "dotenv";
 

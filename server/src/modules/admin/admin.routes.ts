@@ -1,4 +1,4 @@
-console.log("ADMIN ROUTES FILE LOADED");
+// IMPORTS
 import { Router } from "express";
 import { adminController } from "./admin.controller";
 import { auth } from "../../shared/middleware/auth.middleware";

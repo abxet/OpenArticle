@@ -10,10 +10,6 @@ app.use(cors());
 
 app.use(express.json());
 
-app.use((req, res, next) => {
-  console.log(`${req.method} ${req.originalUrl}`);
-  next();
-});
 //test route
 app.get("/test", auth, (_, res) => {
   res.json({

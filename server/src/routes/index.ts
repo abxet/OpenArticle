@@ -1,4 +1,4 @@
-console.log("ROUTES INDEX LOADED");
+
 // IMPORTS
 import { Router } from "express";
 import authRoutes from "../modules/auth/auth.routes"
